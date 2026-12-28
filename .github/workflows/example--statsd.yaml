@@ -23,7 +23,7 @@ jobs:
   export:
     runs-on: ubuntu-latest
     steps:
-      - uses: oakcask/issue-metrics-action@b064fb876147c127d79e0ed52fc5e073ac2fae85 # v1
+      - uses: oakcask/issue-metrics-action@0eeb0ff6aa627561b5bac9459263608f07a87ac7 # v1
         with:
           # This is a example to generate StatsD format with tags.
           # (Note that tags are Datadog extension)
