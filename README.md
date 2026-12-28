@@ -40,7 +40,6 @@ jobs:
           template: |-
             {{#each metrics}}{{name}}:{{value}}|{{statsdType type}}|#{{ddtags tags}}
             {{/each}}
-
 ```
 
 ### Template
