@@ -23,7 +23,7 @@
     "@vercel/ncc": "^0.45.1",
     "semantic-release": "^25.0.9",
     "semantic-release-tags": "^2.0.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "typescript-json-schema": "^0.68.0"
   },
   "dependencies": {
